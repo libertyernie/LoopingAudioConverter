@@ -2,6 +2,8 @@
 
 This application acts as a frontend to other programs and libraries, and allows conversion between the Wii .brstm format and a variety of other formats.
 
+See LoopingAudioConverter/About.html for more information; the primary documentation is there.
+
 Requirements:
 
 * Windows
@@ -19,11 +21,9 @@ Supported input formats:
 
 Supported output formats:
 
-    WAV (with "smpl" chunk if the audio should loop; vgmstream can read these loops)
+    WAV (signed 16-bit PCM) (with "smpl" chunk if the audio should loop; vgmstream can read these loops)
     MP3, using lame
     FLAC or Ogg Vorbis, using SoX
     RSTM (.brstm) and CSTM (.bcstm), using RSTMLib, a subset of BrawlLib
-
-See LoopingAudioConverter/About.html for more information.
 
 **Note:** Each project in this repository has different license terms. See the individual folders for details.
