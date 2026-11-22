@@ -747,15 +747,15 @@ src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAhgAAAJHCAIAAABdPrhlAAAgAElEQ
         href="https://github.com/Thealexbarney/VGAudio">VGAudioCli</a>.<br>
     </p>
     <hr width="100%" size="2">If your input files don't have loop
-    points, but they should, you can specify them in a file called <tt>loop.txt</tt>
-    in the folder you run the program from.<br>
+    points, but they should, you can specify them in a file called <tt>loop.txt</tt>.
+    This file must be in the working directory (unless you're running from the command line, this is the folder LoopingAudioConverter.exe is in).<br>
     <p> Each line should have the format:<br>
     </p>
     <pre>{loop-start} {loop-end} {filename}<br></pre>
     <p>For example:<br>
     </p>
     <pre>853168 5087322 41 Carefree Action.wav<br></pre>
-    <p>Looping Audio Converter will pick up on this file if it exists.
+    <p>Looping Audio Converter will pick up on this file if it exists in the appropriate folder.
       To prevent a song from looping, use a negative number as the loop
       start value.</p>
   </body>
